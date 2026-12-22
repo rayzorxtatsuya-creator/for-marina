@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анатолий ♥ Марина — наша маленькая вселенная</title>
+  <meta name="description" content="Наша маленькая вселенная: любимые фотографии, тёплые слова, живые сердечки и история, которая продолжается.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#fff7f2">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Анатолий ♥ Марина">
+  <meta property="og:title" content="Анатолий ♥ Марина — наша маленькая вселенная">
+  <meta property="og:description" content="Фотографии, признания и сердечки, которые никогда не заканчиваются.">
+  <meta property="og:url" content="https://rayzorxtatsuya-creator.github.io/for-marina/">
+  <meta property="og:image" content="https://rayzorxtatsuya-creator.github.io/for-marina/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Анатолий ♥ Марина — наша маленькая вселенная">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Анатолий ♥ Марина — наша маленькая вселенная">
+  <meta name="twitter:description" content="Фотографии, признания и сердечки, которые никогда не заканчиваются.">
+  <meta name="twitter:image" content="https://rayzorxtatsuya-creator.github.io/for-marina/assets/og-cover.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Анатолий ♥ Марина">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="features.css">
+  <script defer src="photos/photos.js"></script>
+  <script defer src="js/config.js"></script>
+  <script defer src="js/hearts.js"></script>
+  <script defer src="js/store.js"></script>
+  <script defer src="js/music.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/features.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#gallery">Перейти к фотографиям</a>
+
+  <!-- Иконки -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-heart" viewBox="0 0 24 24">
+      <path d="M12 21.35s-7.6-4.7-10.1-9.3C.3 8.7 2.2 4.6 6.1 4.6c2.3 0 3.9 1.3 5.9 3.6 2-2.3 3.6-3.6 5.9-3.6 3.9 0 5.8 4.1 4.2 7.45-2.5 4.6-10.1 9.3-10.1 9.3z"/>
+    </symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24">
+      <path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-settings" viewBox="0 0 24 24">
+      <path d="M4 7h9m4 0h3M4 17h3m4 0h9M4 12h5m4 0h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="15" cy="7" r="2.3" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="9" cy="17" r="2.3" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="11" cy="12" r="2.3" fill="none" stroke="currentColor" stroke-width="2"/>
+    </symbol>
+    <symbol id="icon-music" viewBox="0 0 24 24">
+      <path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="6.5" cy="18" r="2.5" fill="currentColor"/>
+      <circle cx="16.5" cy="16" r="2.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-camera" viewBox="0 0 24 24">
+      <path d="M4 8.5h2.6l1.6-2.5h7.6l1.6 2.5H20a1.5 1.5 0 0 1 1.5 1.5v8A1.5 1.5 0 0 1 20 19.5H4A1.5 1.5 0 0 1 2.5 18v-8A1.5 1.5 0 0 1 4 8.5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <circle cx="12" cy="13.5" r="3.4" fill="none" stroke="currentColor" stroke-width="1.9"/>
+    </symbol>
+    <symbol id="icon-letter" viewBox="0 0 24 24">
+      <rect x="3" y="5.5" width="18" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-left" viewBox="0 0 24 24">
+      <path d="M19 12H5m6 6l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-trash" viewBox="0 0 24 24">
+      <path d="M4.5 7h15M9.5 7V4.8h5V7M6.7 7l.9 12.2h8.8L17.3 7M10 11v4.6M14 11v4.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24">
+      <path d="M5 12.8l4.5 4.4L19.5 6.8" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24">
+      <path d="M12 2.5c.7 5 2.9 7.3 8 8.3-5.1 1-7.3 3.3-8 8.3-.7-5-2.9-7.3-8-8.3 5.1-1 7.3-3.3 8-8.3z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-calendar" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="16" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M3 9.5h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+      <circle cx="8.5" cy="14" r="1.4" fill="currentColor"/>
+      <circle cx="12.5" cy="14" r="1.4" fill="currentColor"/>
+      <circle cx="16.5" cy="17.5" r="1.4" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-question" viewBox="0 0 24 24">
+      <path d="M8.6 9.2a3.5 3.5 0 1 1 5 3.2c-1.1.6-1.6 1.2-1.6 2.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="12" cy="18.4" r="1.4" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-promise" viewBox="0 0 24 24">
+      <path d="M12 3.5l2.5 5.2 5.7.7-4.2 3.9 1.1 5.6L12 16l-5.1 2.9 1.1-5.6-4.2-3.9 5.7-.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <path d="M9 12.2l2.1 2.1L15 10" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-vinyl" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <circle cx="12" cy="12" r="4.6" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".65"/>
+      <circle cx="12" cy="12" r="1.6" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-guest" viewBox="0 0 24 24">
+      <path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+      <circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      <path d="M4.5 19.5l15-15" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-up" viewBox="0 0 24 24">
+      <path d="M12 19V5m-6 6l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24">
+      <path d="M8.5 5.5v13l10-6.5z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-pause" viewBox="0 0 24 24">
+      <rect x="7" y="5.5" width="3.4" height="13" rx="1.2" fill="currentColor"/>
+      <rect x="13.6" y="5.5" width="3.4" height="13" rx="1.2" fill="currentColor"/>
+    </symbol>
+  </svg>
+
+  <!-- Фоновые слои -->
+  <canvas id="live-bg" aria-hidden="true"></canvas>
+  <canvas id="heart-canvas" aria-hidden="true"></canvas>
+  <div class="page-glow" aria-hidden="true">
+    <span class="glow glow-1"></span>
+    <span class="glow glow-2"></span>
+    <span class="glow glow-3"></span>
+  </div>
+  <div id="cursor-layer" aria-hidden="true"></div>
+
+  <!-- Шапка -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Главное меню">
+      <a href="#top" class="brand" aria-label="В начало страницы">
+        <span class="brand-names"><span id="brand-his">Анатолий</span><svg class="brand-heart" aria-hidden="true"><use href="#icon-heart"/></svg><span id="brand-her">Марина</span></span>
+      </a>
+      <div class="nav-links">
+        <a href="#gallery">Моменты</a>
+        <a href="#reasons">Причины</a>
+        <a href="#traditions">Традиции</a>
+        <a href="#questions">Вопросы</a>
+        <a href="#countdown">События</a>
+        <a href="#letter">Письмо</a>
+      </div>
+      <div class="nav-actions">
+        <button id="music-toggle" class="icon-btn music-btn" type="button" aria-pressed="false" aria-label="Включить романтическую музыку" title="Включить романтику ♫">
+          <svg aria-hidden="true"><use href="#icon-music"/></svg>
+          <span class="music-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        </button>
+        <button id="guest-toggle" class="icon-btn guest-btn" type="button" aria-pressed="false" aria-label="Режим гостя: скрыть личное" title="Режим гостя">
+          <svg aria-hidden="true"><use href="#icon-guest"/></svg>
+        </button>
+        <button id="settings-open" class="btn btn-ghost nav-settings" type="button" aria-label="Настроить сайт" aria-haspopup="dialog" aria-controls="settings-drawer">
+          <svg aria-hidden="true"><use href="#icon-settings"/></svg>
+          <span aria-hidden="true">Настроить</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Герой -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero-deco" aria-hidden="true">
+        <span class="deco-heart dh-1">♥</span>
+        <span class="deco-heart dh-2">♥</span>
+        <span class="deco-heart dh-3">♥</span>
+        <span class="deco-star ds-1">✦</span>
+        <span class="deco-star ds-2">✦</span>
+        <span class="deco-star ds-3">✦</span>
+        <span class="deco-ring dr-1"></span>
+        <span class="deco-ring dr-2"></span>
+        <svg class="deco-squiggle" viewBox="0 0 180 60" fill="none">
+          <path d="M4 40 C 24 6, 44 6, 52 34 S 78 62, 92 30 S 122 4, 136 30 S 160 48, 176 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="5 7"/>
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-anim" style="--d:0ms"><span class="eyebrow-dot"></span> наша маленькая вселенная</p>
+          <h1 id="hero-title" class="hero-title hero-anim" style="--d:90ms">
+            <span class="hero-name" id="hero-his">Анатолий</span>
+            <span class="title-heart" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><use href="#icon-heart"/></svg>
+              <i class="th-ring"></i>
+            </span>
+            <span class="hero-name hero-name-accent" id="hero-her">Марина</span>
+          </h1>
+          <p class="hero-script hero-anim" style="--d:180ms">и ещё миллион любимых моментов<span>.</span></p>
+          <p class="hero-lead hero-anim" style="--d:260ms">Здесь живут наши фотографии, тёплые даты, слова, которые не всегда легко сказать вслух, и сердечки, которые никогда не заканчиваются.</p>
+          <div class="hero-actions hero-anim" style="--d:340ms">
+            <a class="btn btn-primary" href="#gallery">
+              <svg aria-hidden="true"><use href="#icon-camera"/></svg>
+              Наши моменты
+            </a>
+            <button class="btn btn-soft" id="open-letter-hero" type="button">
+              <svg aria-hidden="true"><use href="#icon-letter"/></svg>
+              Прочитать письмо
+            </button>
+          </div>
+          <div class="hero-together hero-anim" id="hero-together" style="--d:420ms">
+            <span class="hero-together-heart" aria-hidden="true">♥</span>
+            <span id="hero-together-text">Вместе уже …</span>
+          </div>
+        </div>
+
+        <div class="hero-art hero-anim" style="--d:220ms">
+          <div class="heart-stage" id="heart-stage">
+            <span class="orbit orbit-1" aria-hidden="true"><i>♥</i></span>
+            <span class="orbit orbit-2" aria-hidden="true"><i>♥</i></span>
+            <span class="orbit orbit-3" aria-hidden="true"><i>♥</i></span>
+            <span class="pulse-ring" aria-hidden="true"></span>
+            <span class="pulse-ring pulse-ring-2" aria-hidden="true"></span>
+            <span class="heart-halo" aria-hidden="true"></span>
+            <button class="heart-button" id="hero-heart" type="button" aria-label="Нажми на сердечко и получи комплимент">
+              <svg viewBox="0 0 220 200" aria-hidden="true">
+                <defs>
+                  <linearGradient id="heart-grad" x1="20%" y1="10%" x2="85%" y2="95%">
+                    <stop offset="0%" stop-color="#ff7d96"/>
+                    <stop offset="48%" stop-color="#ee4268"/>
+                    <stop offset="100%" stop-color="#b91e48"/>
+                  </linearGradient>
+                  <radialGradient id="heart-shine-grad" cx="32%" cy="24%" r="55%">
+                    <stop offset="0%" stop-color="#ffffff" stop-opacity=".75"/>
+                    <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <path class="heart-shape" d="M110 184C92 166 22 122 22 68 22 36 47 16 76 16c16 0 28 8 34 20 6-12 18-20 34-20 29 0 54 20 54 52 0 54-70 98-88 116z" fill="url(#heart-grad)"/>
+                <path d="M110 184C92 166 22 122 22 68 22 36 47 16 76 16c16 0 28 8 34 20 6-12 18-20 34-20 29 0 54 20 54 52 0 54-70 98-88 116z" fill="url(#heart-shine-grad)"/>
+                <ellipse cx="76" cy="56" rx="23" ry="12" transform="rotate(-32 76 56)" fill="#fff" opacity=".42"/>
+                <circle cx="54" cy="80" r="5" fill="#fff" opacity=".32"/>
+              </svg>
+            </button>
+            <div class="heart-phrase" id="heart-phrase" role="status" aria-live="polite"></div>
+            <span class="sparkle sp-1" aria-hidden="true"><svg><use href="#icon-sparkle"/></svg></span>
+            <span class="sparkle sp-2" aria-hidden="true"><svg><use href="#icon-sparkle"/></svg></span>
+            <span class="sparkle sp-3" aria-hidden="true"><svg><use href="#icon-sparkle"/></svg></span>
+            <span class="sparkle sp-4" aria-hidden="true"><svg><use href="#icon-sparkle"/></svg></span>
+            <span class="doodle-heart doodle-1" aria-hidden="true">♡</span>
+            <span class="doodle-heart doodle-2" aria-hidden="true">♡</span>
+          </div>
+          <p class="heart-hint"><span aria-hidden="true">☝</span> Нажми на сердечко — оно умеет говорить</p>
+          <div class="heart-counter" aria-live="polite">
+            <span class="heart-counter-ico" aria-hidden="true">♥</span>
+            <span><b id="hearts-count">0</b> <span id="hearts-label">сердечек уже подарено</span></span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#stats" class="scroll-cue" aria-label="Листать вниз"><span></span></a>
+    </section>
+
+    <!-- Бегущая строка -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track"></div>
+    </div>
+
+    <!-- Статистика -->
+    <section class="stats-section" id="stats" aria-labelledby="stats-title">
+      <h2 id="stats-title" class="sr-only">Наша история в цифрах</h2>
+      <div class="container">
+        <div class="stats-card reveal">
+          <div class="stat">
+            <span class="stat-label">вместе уже</span>
+            <span class="stat-value" id="stat-days">∞</span>
+            <span class="stat-sub" id="stat-days-sub">дней — и это только начало</span>
+            <span class="stat-clock" id="stat-clock"></span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">сердечек подарено</span>
+            <span class="stat-value" id="stat-hearts">0</span>
+            <span class="stat-sub">нажимай на большое сердце — счёт растёт</span>
+          </div>
+          <div class="stat">
+            <span class="stat-label">причин любить</span>
+            <span class="stat-value" id="stat-reasons">6</span>
+            <span class="stat-sub">и это ещё далеко не все</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="section gallery-section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-main">
+            <p class="eyebrow">наша фотоплёнка</p>
+            <h2 id="gallery-title" class="section-title">Моменты, которые <em>хочется сохранить</em></h2>
+          </div>
+          <div class="section-head-side">
+            <p class="section-desc">Добавьте ваши фото — они поселятся на этой Polaroid-стенке. Подписи можно менять в настройках.</p>
+            <button id="gallery-add" class="btn btn-primary" type="button">
+              <svg aria-hidden="true"><use href="#icon-plus"/></svg>
+              Добавить фото
+            </button>
+          </div>
+        </header>
+        <div id="gallery-grid" class="gallery-grid" aria-live="polite"></div>
+        <p class="gallery-hint" id="gallery-hint">Нажмите на пустую карточку, чтобы выбрать фото с телефона или компьютера <span aria-hidden="true">♥</span></p>
+      </div>
+    </section>
+
+    <!-- Причины -->
+    <section class="section reasons-section" id="reasons" aria-labelledby="reasons-title">
+      <div class="container">
+        <header class="section-head section-head-center reveal">
+          <p class="eyebrow">список, который не заканчивается</p>
+          <h2 id="reasons-title" class="section-title">За что я тебя <em>люблю</em></h2>
+          <p class="section-desc">Наведи курсор или нажми на карточку — внутри спрятано по одной причине.</p>
+        </header>
+        <div id="reasons-grid" class="reasons-grid"></div>
+      </div>
+    </section>
+
+    <!-- Письмо -->
+    <section class="section letter-section" id="letter" aria-labelledby="letter-title">
+      <div class="container letter-grid">
+        <div class="letter-copy reveal">
+          <p class="eyebrow">кое-что важное</p>
+          <h2 id="letter-title" class="section-title">У меня есть <em>письмо</em> для тебя</h2>
+          <p class="section-desc">Без повода и без даты — просто потому, что ты есть. Нажми на конверт: он уже запечатан сердечком.</p>
+          <button class="btn btn-soft" id="open-letter" type="button">
+            Открыть письмо
+            <svg aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+          </button>
+          <p class="letter-tip">Текст письма можно изменить в настройках — напиши своими словами.</p>
+        </div>
+        <div class="letter-art reveal">
+          <button class="envelope" id="envelope" type="button" aria-label="Открыть письмо">
+            <span class="env-shadow" aria-hidden="true"></span>
+            <span class="env-back" aria-hidden="true"></span>
+            <span class="env-letter" aria-hidden="true">
+              <span class="env-letter-line"></span>
+              <span class="env-letter-line short"></span>
+              <span class="env-letter-heart">♥</span>
+            </span>
+            <span class="env-front" aria-hidden="true"></span>
+            <span class="env-flap" aria-hidden="true"></span>
+            <span class="env-seal" aria-hidden="true"><svg><use href="#icon-heart"/></svg></span>
+            <span class="env-stamp" aria-hidden="true">с любовью</span>
+          </button>
+          <p class="envelope-caption">нажми на конверт <span aria-hidden="true">✉</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Обратный отсчёт -->
+    <section class="section countdown-section" id="countdown" aria-labelledby="countdown-title">
+      <div class="container">
+        <header class="section-head section-head-center reveal">
+          <p class="eyebrow">ждём с нетерпением</p>
+          <h2 id="countdown-title" class="section-title">Наши <em>события</em></h2>
+          <p class="section-desc">Дни, часы и минуты до моментов, которые мы уже начали считать. Добавить новые можно в настройках.</p>
+        </header>
+        <div id="events-grid" class="events-grid"></div>
+      </div>
+    </section>
+
+    <!-- Традиции и обещания -->
+    <section class="section traditions-section" id="traditions" aria-labelledby="traditions-title">
+      <div class="container">
+        <header class="section-head section-head-center reveal">
+          <p class="eyebrow">только наше</p>
+          <h2 id="traditions-title" class="section-title">Традиции и <em>обещания</em></h2>
+          <p class="section-desc">Маленькие ритуалы, которые мы повторяем, и слова, которые мы держим.</p>
+        </header>
+        <div class="traditions-grid">
+          <div class="traditions-col reveal">
+            <h3 class="col-title"><svg aria-hidden="true"><use href="#icon-star"/></svg> Наши традиции</h3>
+            <ul id="traditions-list" class="traditions-list"></ul>
+          </div>
+          <div class="traditions-col reveal">
+            <h3 class="col-title"><svg aria-hidden="true"><use href="#icon-promise"/></svg> Обещания</h3>
+            <ul id="promises-list" class="promises-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Вопросы друг другу -->
+    <section class="section questions-section" id="questions" aria-labelledby="questions-title">
+      <div class="container">
+        <header class="section-head section-head-center reveal">
+          <p class="eyebrow">разговоры по душам</p>
+          <h2 id="questions-title" class="section-title">Вопросы <em>друг другу</em></h2>
+          <p class="section-desc">Тяните по одному вопросу за раз — и отвечайте честно. Здесь не бывает скучных ответов.</p>
+        </header>
+        <div class="question-card reveal" id="question-card">
+          <span class="question-deco qd-1" aria-hidden="true">?</span>
+          <span class="question-deco qd-2" aria-hidden="true">?</span>
+          <p class="question-label" id="question-label">вопрос для двоих</p>
+          <blockquote class="question-text" id="question-text">Нажмите «Новый вопрос» — и поговорите по душам ♥</blockquote>
+          <div class="question-actions">
+            <button class="btn btn-primary" id="question-next" type="button">
+              <svg aria-hidden="true"><use href="#icon-question"/></svg>
+              Новый вопрос
+            </button>
+            <button class="btn btn-soft" id="question-done" type="button">
+              <svg aria-hidden="true"><use href="#icon-check"/></svg>
+              Обсудили
+            </button>
+          </div>
+          <p class="question-counter" id="question-counter"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Наша песня -->
+    <section class="section song-section" id="song" aria-labelledby="song-title">
+      <div class="container song-grid">
+        <div class="song-copy reveal">
+          <p class="eyebrow">играет только для нас</p>
+          <h2 id="song-title" class="section-title">Наша <em>песня</em></h2>
+          <p class="song-name" id="song-name">Наша мелодия</p>
+          <p class="song-note" id="song-note">Эта мелодия играет, когда мы вместе. Название, исполнителя и пару тёплых слов можно записать в настройках — и даже вставить ссылку на настоящий трек.</p>
+          <button class="btn btn-primary" id="song-play" type="button" aria-pressed="false">
+            <svg class="song-play-ico" aria-hidden="true"><use href="#icon-play"/></svg>
+            <span id="song-play-label">Включить нашу песню</span>
+          </button>
+        </div>
+        <div class="song-art reveal" aria-hidden="true">
+          <div class="vinyl" id="vinyl">
+            <span class="vinyl-disc"></span>
+            <span class="vinyl-label-heart">♥</span>
+            <span class="vinyl-shine"></span>
+          </div>
+          <div class="tonearm" id="tonearm"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Финал -->
+    <section class="cta-section" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta-card reveal" id="cta-card">
+          <span class="cta-bg-heart cbh-1" aria-hidden="true">♥</span>
+          <span class="cta-bg-heart cbh-2" aria-hidden="true">♥</span>
+          <span class="cta-bg-heart cbh-3" aria-hidden="true">♥</span>
+          <span class="cta-bg-star cbs-1" aria-hidden="true">✦</span>
+          <span class="cta-bg-star cbs-2" aria-hidden="true">✦</span>
+          <p class="eyebrow light">и знаешь что?</p>
+          <h2 id="cta-title" class="cta-title">Я тебя люблю. <em>Очень.</em></h2>
+          <p class="cta-desc">Сильнее, чем можно показать словами. Но я всё равно попробую.</p>
+          <button class="btn btn-light" id="cta-hearts" type="button">
+            <svg aria-hidden="true"><use href="#icon-heart"/></svg>
+            Ещё сердечек!
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#top" class="brand footer-brand" aria-label="Наверх">
+        <span class="brand-names"><span id="footer-his">Анатолий</span><svg class="brand-heart" aria-hidden="true"><use href="#icon-heart"/></svg><span id="footer-her">Марина</span></span>
+      </a>
+      <p class="footer-note">Сделано с <span class="footer-heart" aria-hidden="true">♥</span> <span id="footer-for">для тебя, Марина</span></p>
+      <button class="footer-settings" id="settings-open-2" type="button">Настроить сайт</button>
+    </div>
+  </footer>
+
+  <!-- Скрытый input для загрузки фото -->
+  <input type="file" id="photo-input" accept="image/jpeg,image/png,image/webp,image/gif,image/avif" multiple hidden>
+  <input type="file" id="song-input" accept="audio/*" hidden>
+
+  <!-- Плавающие быстрые кнопки -->
+  <div class="fab" id="fab">
+    <div class="fab-menu" id="fab-menu" hidden>
+      <button class="fab-item" type="button" data-fab="top" aria-label="Наверх">
+        <svg aria-hidden="true"><use href="#icon-up"/></svg><span>Наверх</span>
+      </button>
+      <button class="fab-item" type="button" data-fab="gallery" aria-label="К фотографиям">
+        <svg aria-hidden="true"><use href="#icon-camera"/></svg><span>Моменты</span>
+      </button>
+      <button class="fab-item fab-private" type="button" data-fab="letter" aria-label="Открыть письмо">
+        <svg aria-hidden="true"><use href="#icon-letter"/></svg><span>Письмо</span>
+      </button>
+      <button class="fab-item fab-private" type="button" data-fab="questions" aria-label="К вопросам">
+        <svg aria-hidden="true"><use href="#icon-question"/></svg><span>Вопросы</span>
+      </button>
+      <button class="fab-item" type="button" data-fab="music" aria-label="Включить или выключить музыку">
+        <svg aria-hidden="true"><use href="#icon-music"/></svg><span>Музыка</span>
+      </button>
+    </div>
+    <button class="fab-main" id="fab-main" type="button" aria-expanded="false" aria-controls="fab-menu" aria-label="Быстрые кнопки">
+      <svg class="fab-heart" aria-hidden="true"><use href="#icon-heart"/></svg>
+      <svg class="fab-close" aria-hidden="true"><use href="#icon-close"/></svg>
+    </button>
+  </div>
+
+  <!-- Затемнение для настроек -->
+  <div class="overlay" id="drawer-overlay" hidden></div>
+
+  <!-- Панель настроек -->
+  <aside class="drawer" id="settings-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-head">
+      <div>
+        <p class="eyebrow">сделаем сайт вашим</p>
+        <h2 id="drawer-title">Настройки</h2>
+      </div>
+      <button class="icon-btn" id="settings-close" type="button" aria-label="Закрыть настройки">
+        <svg aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <section class="field-group">
+        <h3><span class="group-num">01</span> Как вас зовут?</h3>
+        <div class="two-cols">
+          <label class="field">
+            <span>Твоё имя</span>
+            <input id="input-his" type="text" maxlength="18" placeholder="например, Саша" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Её имя</span>
+            <input id="input-her" type="text" maxlength="18" placeholder="например, Маша" autocomplete="off">
+          </label>
+        </div>
+        <p class="field-hint">Имена появятся в шапке, в письме, в комплиментах и в подвале сайта.</p>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">02</span> Когда началась ваша история?</h3>
+        <label class="field">
+          <span>Дата первой встречи или начала отношений</span>
+          <input id="input-date" type="date">
+        </label>
+        <p class="field-hint">Сайт сам посчитает, сколько вы вместе: дни, часы, минуты и секунды. Если дата не выбрана, счётчик показывает «∞».</p>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">03</span> Причины любить</h3>
+        <label class="field">
+          <span>Каждая строка — отдельная карточка (до 8)</span>
+          <textarea id="input-reasons" rows="7" spellcheck="true"></textarea>
+        </label>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">04</span> Письмо для неё</h3>
+        <label class="field">
+          <span>Текст письма</span>
+          <textarea id="input-letter" rows="10" spellcheck="true"></textarea>
+        </label>
+        <label class="field">
+          <span>Подпись</span>
+          <input id="input-sign" type="text" maxlength="40" placeholder="Твой навсегда" autocomplete="off">
+        </label>
+        <p class="field-hint">Пустая строка разделяет абзацы. Первая строка станет обращением.</p>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">05</span> Фотографии</h3>
+        <p class="field-hint" id="photo-manager-hint">Фото можно добавлять прямо на сайте. Здесь же их можно подписать или удалить.</p>
+        <div class="photo-manager" id="photo-manager"></div>
+        <button class="btn btn-soft btn-block" id="drawer-add-photo" type="button">
+          <svg aria-hidden="true"><use href="#icon-plus"/></svg>
+          Добавить фото
+        </button>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">06</span> Традиции</h3>
+        <label class="field">
+          <span>Каждая строка — традиция: «Название — описание»</span>
+          <textarea id="input-traditions" rows="6" spellcheck="true"></textarea>
+        </label>
+        <p class="field-hint">Можно и без описания — просто название. Разделитель: « — », « — » или «|».</p>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">07</span> Обещания</h3>
+        <label class="field">
+          <span>Каждая строка — обещание (можно отмечать выполненные)</span>
+          <textarea id="input-promises" rows="6" spellcheck="true"></textarea>
+        </label>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">08</span> Вопросы друг другу</h3>
+        <label class="field">
+          <span>Каждая строка — вопрос для колоды</span>
+          <textarea id="input-questions" rows="6" spellcheck="true"></textarea>
+        </label>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">09</span> Важные события</h3>
+        <label class="field">
+          <span>Каждая строка: «Название — дата» (например, Поездка к морю — 2027-07-14)</span>
+          <textarea id="input-events" rows="5" spellcheck="false"></textarea>
+        </label>
+        <p class="field-hint">Дата в формате ГГГГ-ММ-ДД. Для прошедших событий сайт покажет, сколько дней назад это было.</p>
+      </section>
+
+      <section class="field-group">
+        <h3><span class="group-num">10</span> Наша песня и живой фон</h3>
+        <div class="two-cols">
+          <label class="field">
+            <span>Название песни</span>
+            <input id="input-song-title" type="text" maxlength="60" placeholder="Наша мелодия" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Исполнитель</span>
+            <input id="input-song-artist" type="text" maxlength="60" placeholder="например, мы сами" autocomplete="off">
+          </label>
+        </div>
+        <label class="field">
+          <span>Почему это наша песня</span>
+          <textarea id="input-song-note" rows="3" spellcheck="true"></textarea>
+        </label>
+        <label class="field">
+          <span>Ссылка на трек (mp3/ogg, по желанию)</span>
+          <input id="input-song-url" type="url" placeholder="https://…/nasha-pesnya.mp3" autocomplete="off">
+        </label>
+        <p class="field-hint">Без ссылки играет нежная мелодия, сочинённая специально для сайта.</p>
+        <label class="check-field">
+          <input id="input-live-bg" type="checkbox">
+          <span>Живой фон: плывущие сердечки и звёздочки</span>
+        </label>
+      </section>
+
+      <section class="field-group danger-zone">
+        <h3><span class="group-num">11</span> Сброс</h3>
+        <div class="danger-buttons">
+          <button class="btn btn-danger-ghost" id="reset-text" type="button">Вернуть тексты по умолчанию</button>
+          <button class="btn btn-danger-ghost" id="reset-all" type="button">Сбросить всё</button>
+        </div>
+        <p class="field-hint">«Сбросить всё» удалит имена, дату, тексты и все добавленные фотографии.</p>
+      </section>
+
+      <p class="drawer-status" id="save-status" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <!-- Просмотр фото -->
+  <div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии" hidden>
+    <div class="modal-backdrop" data-close="lightbox"></div>
+    <div class="lightbox-inner">
+      <button class="icon-btn lightbox-close" data-close="lightbox" type="button" aria-label="Закрыть просмотр">
+        <svg aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <button class="icon-btn lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Предыдущее фото">
+        <svg aria-hidden="true"><use href="#icon-arrow-left"/></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <div class="lightbox-img-wrap"><img id="lightbox-img" src="" alt=""></div>
+        <figcaption>
+          <span id="lightbox-caption"></span>
+          <span id="lightbox-counter" class="lightbox-counter"></span>
+        </figcaption>
+      </figure>
+      <button class="icon-btn lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Следующее фото">
+        <svg aria-hidden="true"><use href="#icon-arrow-right"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Письмо -->
+  <div class="modal letter-modal" id="letter-modal" role="dialog" aria-modal="true" aria-labelledby="letter-modal-title" hidden>
+    <div class="modal-backdrop" data-close="letter"></div>
+    <div class="letter-paper">
+      <span class="paper-tape" aria-hidden="true"></span>
+      <button class="icon-btn paper-close" data-close="letter" type="button" aria-label="Закрыть письмо">
+        <svg aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <p class="paper-date" id="letter-date"></p>
+      <h2 class="paper-title" id="letter-modal-title">Любимая Марина,</h2>
+      <div class="paper-body" id="letter-body"></div>
+      <p class="paper-sign" id="letter-sign"></p>
+      <button class="paper-heart-btn" id="letter-hearts" type="button">
+        <svg aria-hidden="true"><use href="#icon-heart"/></svg>
+        <span>Отправить сердечки в ответ</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Подтверждение -->
+  <div class="modal confirm-modal" id="confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-text" hidden>
+    <div class="modal-backdrop" data-close="confirm"></div>
+    <div class="confirm-box">
+      <span class="confirm-ico" aria-hidden="true"><svg><use href="#icon-heart"/></svg></span>
+      <h3 id="confirm-title">Сбросить всё?</h3>
+      <p id="confirm-text">Имена, дата, тексты и все добавленные фотографии исчезнут. Это действие нельзя отменить.</p>
+      <div class="confirm-actions">
+        <button class="btn btn-soft" id="confirm-cancel" type="button">Отмена</button>
+        <button class="btn btn-danger" id="confirm-ok" type="button">Да, сбросить</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <noscript>
+    <div class="noscript">Для работы сайта нужен включённый JavaScript — тогда сердечки смогут биться, а фото — загружаться.</div>
+  </noscript>
+</body>
+</html>

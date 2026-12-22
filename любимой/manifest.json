@@ -1,0 +1,26 @@
+{
+  "name": "Анатолий ♥ Марина — наша маленькая вселенная",
+  "short_name": "Толя ♥ Марина",
+  "description": "Наша маленькая вселенная: фотографии, тёплые слова, традиции, обещания и сердечки, которые никогда не заканчиваются.",
+  "lang": "ru",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff7f2",
+  "theme_color": "#fff7f2",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
